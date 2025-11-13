@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>致我们未落幕的大学青春</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #8b5a2b;
+            --secondary: #d4a76a;
+            --light: #f9f3e9;
+            --dark: #5d4037;
+            --accent: #e67e22;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d4a76a' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            position: relative;
+        }
+        
+        .ginkgo-leaf {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            opacity: 0.7;
+            z-index: -1;
+        }
+        
+        .leaf-1 {
+            top: 10%;
+            left: 10%;
+            transform: rotate(45deg);
+        }
+        
+        .leaf-2 {
+            top: 20%;
+            right: 15%;
+            transform: rotate(-20deg);
+        }
+        
+        .leaf-3 {
+            bottom: 10%;
+            left: 15%;
+            transform: rotate(80deg);
+        }
+        
+        .leaf-4 {
+            bottom: 20%;
+            right: 10%;
+            transform: rotate(-60deg);
+        }
+        
+        h1 {
+            color: var(--primary);
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--dark);
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .btn:hover {
+            background-color: var(--dark);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--dark);
+        }
+        
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .stories-grid {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .sidebar {
+            flex: 1;
+            min-width: 250px;
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .card-title {
+            font-size: 1.3rem;
+            color: var(--primary);
+        }
+        
+        .card-meta {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        
+        .card-content {
+            margin-bottom: 15px;
+        }
+        
+        .card-actions {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .action-btn {
+            background: none;
+            border: none;
+            color: var(--dark);
+            cursor: pointer;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .action-btn:hover {
+            color: var(--accent);
+        }
+        
+        .comments-section {
+            margin-top: 20px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        .comment {
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .comment-form {
+            display: flex;
+            margin-top: 15px;
+        }
+        
+        .comment-input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 20px 0 0 20px;
+            outline: none;
+        }
+        
+        .comment-submit {
+            padding: 10px 15px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 0 20px 20px 0;
+            cursor: pointer;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 600px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #888;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .visibility-options {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .visibility-option {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .visibility-option.selected {
+            border-color: var(--primary);
+            background-color: rgba(139, 90, 43, 0.1);
+        }
+        
+        .filter-badwords {
+            color: #e74c3c;
+            font-size: 0.9rem;
+            margin-top: 5px;
+            display: none;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            border-top: 1px solid #eee;
+            color: #888;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="ginkgo-leaf leaf-1">
+                <i class="fas fa-leaf" style="color: var(--secondary); font-size: 40px;"></i>
+            </div>
+            <div class="ginkgo-leaf leaf-2">
+                <i class="fas fa-leaf" style="color: var(--secondary); font-size: 40px;"></i>
+            </div>
+            <div class="ginkgo-leaf leaf-3">
+                <i class="fas fa-leaf" style="color: var(--secondary); font-size: 40px;"></i>
+            </div>
+            <div class="ginkgo-leaf leaf-4">
+                <i class="fas fa-leaf" style="color: var(--secondary); font-size: 40px;"></i>
+            </div>
+            
+            <h1>致我们未落幕的大学青春</h1>
+            <p class="subtitle">匿名信笺，藏着彼此的事儿，在这里，写下你的某帧画面、某句心动、某次笨拙的勇敢。你的故事，会和无数个"我们"的故事重叠，拼成最完整的大学青春图谱。</p>
+            <button class="btn" id="createStoryBtn">写下我的故事</button>
+        </header>
+        
+        <div class="main-content">
+            <div class="stories-grid" id="storiesContainer">
+                <!-- 故事卡片将通过JavaScript动态生成 -->
+            </div>
+            
+            <div class="sidebar">
+                <h2>关于青春记忆</h2>
+                <p>这里是我们共同的青春记忆空间，每个人都可以匿名分享自己的故事。</p>
+                
+                <div class="card">
+                    <h3>如何使用</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>点击"写下我的故事"创建专属页面</li>
+                        <li>为你的故事命名并设置可见性</li>
+                        <li>公开的故事可以被所有人看到和评论</li>
+                        <li>私密的故事只有你自己能看到</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>青春记忆统计</h3>
+                    <p>已收集 <span id="totalStories">12</span> 个故事</p>
+                    <p>收到 <span id="totalComments">47</span> 条评论</p>
+                    <p>获得 <span id="totalLikes">89</span> 次点赞</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>致我们未落幕的大学青春 &copy; 2023 | 匿名信笺</p>
+        </footer>
+    </div>
+    
+    <!-- 创建故事模态框 -->
+    <div class="modal" id="createStoryModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>写下你的青春故事</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <form id="storyForm">
+                <div class="form-group">
+                    <label for="storyTitle">故事标题</label>
+                    <input type="text" id="storyTitle" placeholder="给你的故事起个名字..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pageName">页面名称</label>
+                    <input type="text" id="pageName" placeholder="你的专属页面名称..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="storyContent">故事内容</label>
+                    <textarea id="storyContent" placeholder="写下你的青春记忆..." required></textarea>
+                    <div class="filter-badwords" id="contentFilterWarning"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label>可见性设置</label>
+                    <div class="visibility-options">
+                        <div class="visibility-option selected" data-value="public">
+                            <i class="fas fa-globe"></i>
+                            <p>公开</p>
+                            <small>所有人可见</small>
+                        </div>
+                        <div class="visibility-option" data-value="private">
+                            <i class="fas fa-lock"></i>
+                            <p>私密</p>
+                            <small>仅自己可见</small>
+                        </div>
+                    </div>
+                    <input type="hidden" id="visibility" value="public">
+                </div>
+                
+                <button type="submit" class="btn">发布故事</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- 故事详情模态框 -->
+    <div class="modal" id="storyDetailModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="detailTitle">故事标题</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <div class="card-meta" id="detailMeta">发布于 2023-10-15</div>
+            <div class="card-content" id="detailContent">
+                故事内容...
+            </div>
+            
+            <div class="comments-section">
+                <h3>评论 (<span id="commentsCount">0</span>)</h3>
+                <div id="commentsList">
+                    <!-- 评论列表 -->
+                </div>
+                
+                <form class="comment-form" id="commentForm">
+                    <input type="text" class="comment-input" placeholder="写下你的评论..." id="commentText">
+                    <button type="submit" class="comment-submit">发送</button>
+                </form>
+                <div class="filter-badwords" id="commentFilterWarning"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 模拟数据 - 实际应用中应从服务器获取
+        let stories = [
+            {
+                id: 1,
+                title: "图书馆的偶遇",
+                content: "那天在图书馆复习，偶然抬头看见一个熟悉的身影，那一刻心跳加速，原来喜欢一个人是这样的感觉。",
+                author: "匿名",
+                date: "2023-10-10",
+                visibility: "public",
+                likes: 15,
+                comments: [
+                    { id: 1, author: "匿名", content: "同感！我也在图书馆遇到过心动的人", date: "2023-10-11" },
+                    { id: 2, author: "匿名", content: "青春的美好回忆", date: "2023-10-12" }
+                ]
+            },
+            {
+                id: 2,
+                title: "第一次参加社团活动",
+                content: "刚进入大学时很害羞，鼓起勇气参加了摄影社，认识了一群志同道合的朋友，现在回想起来真是美好的开始。",
+                author: "匿名",
+                date: "2023-10-05",
+                visibility: "public",
+                likes: 8,
+                comments: [
+                    { id: 1, author: "匿名", content: "社团活动真的是大学生活的重要组成部分", date: "2023-10-06" }
+                ]
+            },
+            {
+                id: 3,
+                title: "毕业晚会上的告白",
+                content: "在毕业晚会上，我终于鼓起勇气向暗恋四年的她表白了，虽然被拒绝了，但至少没有留下遗憾。",
+                author: "匿名",
+                date: "2023-09-28",
+                visibility: "public",
+                likes: 23,
+                comments: [
+                    { id: 1, author: "匿名", content: "勇敢！至少尝试过", date: "2023-09-29" },
+                    { id: 2, author: "匿名", content: "毕业季总是充满各种情感", date: "2023-09-30" },
+                    { id: 3, author: "匿名", content: "我也做过类似的事情，不后悔", date: "2023-10-01" }
+                ]
+            }
+        ];
+
+        // 屏蔽关键词列表
+        const bannedWords = ["脏话", "侮辱", "攻击", "不良内容"];
+
+        // DOM元素
+        const createStoryBtn = document.getElementById('createStoryBtn');
+        const createStoryModal = document.getElementById('createStoryModal');
+        const storyDetailModal = document.getElementById('storyDetailModal');
+        const closeBtns = document.querySelectorAll('.close-btn');
+        const storyForm = document.getElementById('storyForm');
+        const commentForm = document.getElementById('commentForm');
+        const storiesContainer = document.getElementById('storiesContainer');
+        const visibilityOptions = document.querySelectorAll('.visibility-option');
+        const visibilityInput = document.getElementById('visibility');
+        
+        // 初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            displayStories();
+            updateStats();
+            
+            // 事件监听器
+            createStoryBtn.addEventListener('click', () => {
+                createStoryModal.style.display = 'flex';
+            });
+            
+            closeBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    createStoryModal.style.display = 'none';
+                    storyDetailModal.style.display = 'none';
+                });
+            });
+            
+            // 点击模态框外部关闭
+            window.addEventListener('click', (e) => {
+                if (e.target === createStoryModal) {
+                    createStoryModal.style.display = 'none';
+                }
+                if (e.target === storyDetailModal) {
+                    storyDetailModal.style.display = 'none';
+                }
+            });
+            
+            // 可见性选项
+            visibilityOptions.forEach(option => {
+                option.addEventListener('click', () => {
+                    visibilityOptions.forEach(opt => opt.classList.remove('selected'));
+                    option.classList.add('selected');
+                    visibilityInput.value = option.getAttribute('data-value');
+                });
+            });
+            
+            // 提交故事表单
+            storyForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                createStory();
+            });
+            
+            // 提交评论表单
+            commentForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                addComment();
+            });
+            
+            // 内容过滤
+            document.getElementById('storyContent').addEventListener('input', filterContent);
+            document.getElementById('commentText').addEventListener('input', filterComment);
+        });
+        
+        // 显示故事列表
+        function displayStories() {
+            storiesContainer.innerHTML = '';
+            
+            const publicStories = stories.filter(story => story.visibility === 'public');
+            
+            if (publicStories.length === 0) {
+                storiesContainer.innerHTML = '<div class="card"><p>还没有公开的故事，成为第一个分享的人吧！</p></div>';
+                return;
+            }
+            
+            publicStories.forEach(story => {
+                const storyCard = document.createElement('div');
+                storyCard.className = 'card';
+                storyCard.innerHTML = `
+                    <div class="card-header">
+                        <h3 class="card-title">${story.title}</h3>
+                        <div class="card-meta">${story.date}</div>
+                    </div>
+                    <div class="card-content">
+                        <p>${story.content.substring(0, 100)}${story.content.length > 100 ? '...' : ''}</p>
+                    </div>
+                    <div class="card-actions">
+                        <button class="action-btn like-btn" data-id="${story.id}">
+                            <i class="fas fa-heart"></i> <span>${story.likes}</span>
+                        </button>
+                        <button class="action-btn comment-btn" data-id="${story.id}">
+                            <i class="fas fa-comment"></i> <span>${story.comments.length}</span>
+                        </button>
+                        <button class="action-btn view-btn" data-id="${story.id}">
+                            <i class="fas fa-eye"></i> 查看详情
+                        </button>
+                    </div>
+                `;
+                storiesContainer.appendChild(storyCard);
+            });
+            
+            // 添加事件监听器
+            document.querySelectorAll('.like-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const storyId = parseInt(btn.getAttribute('data-id'));
+                    likeStory(storyId);
+                });
+            });
+            
+            document.querySelectorAll('.view-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const storyId = parseInt(btn.getAttribute('data-id'));
+                    viewStory(storyId);
+                });
+            });
+        }
+        
+        // 创建新故事
+        function createStory() {
+            const title = document.getElementById('storyTitle').value;
+            const pageName = document.getElementById('pageName').value;
+            const content = document.getElementById('storyContent').value;
+            const visibility = document.getElementById('visibility').value;
+            
+            // 检查是否包含屏蔽词
+            if (containsBannedWords(content)) {
+                document.getElementById('contentFilterWarning').style.display = 'block';
+                document.getElementById('contentFilterWarning').textContent = '内容包含不适当词汇，请修改后重新提交';
+                return;
+            }
+            
+            const newStory = {
+                id: stories.length + 1,
+                title: title,
+                content: content,
+                author: pageName,
+                date: new Date().toISOString().split('T')[0],
+                visibility: visibility,
+                likes: 0,
+                comments: []
+            };
+            
+            stories.push(newStory);
+            displayStories();
+            updateStats();
+            
+            // 重置表单并关闭模态框
+            storyForm.reset();
+            createStoryModal.style.display = 'none';
+            
+            // 显示成功消息
+            alert('故事发布成功！');
+        }
+        
+        // 查看故事详情
+        function viewStory(storyId) {
+            const story = stories.find(s => s.id === storyId);
+            if (!story) return;
+            
+            document.getElementById('detailTitle').textContent = story.title;
+            document.getElementById('detailMeta').textContent = `发布于 ${story.date} by ${story.author}`;
+            document.getElementById('detailContent').textContent = story.content;
+            document.getElementById('commentsCount').textContent = story.comments.length;
+            
+            // 显示评论
+            const commentsList = document.getElementById('commentsList');
+            commentsList.innerHTML = '';
+            
+            if (story.comments.length === 0) {
+                commentsList.innerHTML = '<p>暂无评论</p>';
+            } else {
+                story.comments.forEach(comment => {
+                    const commentElement = document.createElement('div');
+                    commentElement.className = 'comment';
+                    commentElement.innerHTML = `
+                        <p>${comment.content}</p>
+                        <div class="card-meta">${comment.date} by ${comment.author}</div>
+                    `;
+                    commentsList.appendChild(commentElement);
+                });
+            }
+            
+            // 设置当前查看的故事ID
+            commentForm.setAttribute('data-story-id', storyId);
+            
+            storyDetailModal.style.display = 'flex';
+        }
+        
+        // 点赞故事
+        function likeStory(storyId) {
+            const story = stories.find(s => s.id === storyId);
+            if (story) {
+                story.likes++;
+                displayStories();
+                updateStats();
+            }
+        }
+        
+        // 添加评论
+        function addComment() {
+            const storyId = parseInt(commentForm.getAttribute('data-story-id'));
+            const content = document.getElementById('commentText').value;
+            
+            if (!content.trim()) return;
+            
+            // 检查是否包含屏蔽词
+            if (containsBannedWords(content)) {
+                document.getElementById('commentFilterWarning').style.display = 'block';
+                document.getElementById('commentFilterWarning').textContent = '评论包含不适当词汇，请修改后重新提交';
+                return;
+            }
+            
+            const story = stories.find(s => s.id === storyId);
+            if (story) {
+                const newComment = {
+                    id: story.comments.length + 1,
+                    author: "匿名",
+                    content: content,
+                    date: new Date().toISOString().split('T')[0]
+                };
+                
+                story.comments.push(newComment);
+                viewStory(storyId); // 刷新评论显示
+                updateStats();
+                
+                // 清空评论框
+                document.getElementById('commentText').value = '';
+                document.getElementById('commentFilterWarning').style.display = 'none';
+            }
+        }
+        
+        // 更新统计信息
+        function updateStats() {
+            const totalStories = stories.length;
+            const totalComments = stories.reduce((sum, story) => sum + story.comments.length, 0);
+            const totalLikes = stories.reduce((sum, story) => sum + story.likes, 0);
+            
+            document.getElementById('totalStories').textContent = totalStories;
+            document.getElementById('totalComments').textContent = totalComments;
+            document.getElementById('totalLikes').textContent = totalLikes;
+        }
+        
+        // 检查是否包含屏蔽词
+        function containsBannedWords(text) {
+            return bannedWords.some(word => text.includes(word));
+        }
+        
+        // 内容过滤
+        function filterContent() {
+            const content = document.getElementById('storyContent').value;
+            const warning = document.getElementById('contentFilterWarning');
+            
+            if (containsBannedWords(content)) {
+                warning.style.display = 'block';
+                warning.textContent = '内容包含不适当词汇，请修改';
+            } else {
+                warning.style.display = 'none';
+            }
+        }
+        
+        // 评论过滤
+        function filterComment() {
+            const content = document.getElementById('commentText').value;
+            const warning = document.getElementById('commentFilterWarning');
+            
+            if (containsBannedWords(content)) {
+                warning.style.display = 'block';
+                warning.textContent = '评论包含不适当词汇，请修改';
+            } else {
+                warning.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
